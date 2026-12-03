@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plumber Wakefield | Emergency Plumbing | Plumber To The Rescue</title>
+    <meta name="description" content="Looking for a reliable plumber in Wakefield? Contact Plumber To The Rescue for plumbing repairs, emergency callouts, boiler services and bathroom installations.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#102B46',
+                            deep: '#0B2035',
+                            light: '#173D5D'
+                        },
+                        orange: {
+                            DEFAULT: '#F47B20',
+                            light: '#FFF2E8',
+                            hover: '#d96a18'
+                        },
+                        grey: {
+                            bg: '#F3F6F9',
+                            border: '#E3E9EF',
+                            text: '#68798A',
+                            dark: '#233548'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Manrope', 'sans-serif'],
+                        body: ['Inter', 'sans-serif']
+                    },
+                    container: {
+                        center: true,
+                        padding: '1rem',
+                        screens: {
+                            sm: '640px',
+                            md: '768px',
+                            lg: '1024px',
+                            xl: '1280px',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles & Animations */
+        body { font-family: 'Inter', sans-serif; color: #233548; overflow-x: hidden; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Manrope', sans-serif; }
+        
+        .fade-in-up { animation: fadeInUp 0.8s ease-out forwards; opacity: 0; transform: translateY(20px); }
+        @keyframes fadeInUp { to { opacity: 1; transform: translateY(0); } }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+
+        /* Smooth Scroll */
+        html { scroll-behavior: smooth; }
+
+        /* Mobile Menu Transition */
+        #mobile-menu { transition: transform 0.3s ease-in-out; }
+        .menu-open { transform: translateX(0) !important; }
+        .menu-closed { transform: translateX(100%); }
+
+        /* Active Nav Link */
+        .nav-link.active { color: #F47B20; font-weight: 700; }
+    </style>
+
+    <!-- Schema Markup (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Plumber To The Rescue Wakefield",
+      "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/mcuvVVnSI6y32vcJ/plumber-to-the-rescue-logo-zuPzXRY7J14k8xFJ.png",
+      "telephone": "+447525539630",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "61 Manorfield Dr, Horbury",
+        "addressLocality": "Wakefield",
+        "postalCode": "WF4 6JZ",
+        "addressCountry": "UK"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "46"
+      },
+      "priceRange": "££"
+    }
+    </script>
+</head>
+<body class="bg-white flex flex-col min-h-screen">
+
+    <!-- Announcement Bar -->
+    <div class="bg-navy-deep text-white text-xs md:text-sm py-2 text-center font-medium tracking-wide">
+        <span class="hidden md:inline">Professional Plumbing Services Across Wakefield • </span>
+        24-Hour Emergency Availability • Call Now: <a href="tel:+447525539630" class="text-orange underline hover:text-orange-light transition-colors">07525 539630</a>
+    </div>
+
+    <!-- Header -->
+    <header id="main-header" class="sticky top-0 z-50 bg-white shadow-md transition-all duration-300">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" onclick="router('home')" class="flex-shrink-0">
+                <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/mcuvVVnSI6y32vcJ/plumber-to-the-rescue-logo-zuPzXRY7J14k8xFJ.png" alt="Plumber To The Rescue Wakefield Logo" class="h-12 w-auto object-contain">
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex space-x-8 items-center">
+                <a href="#" onclick="router('home')" class="nav-link text-grey-dark hover:text-orange font-medium transition-colors" data-page="home">Home</a>
+                <a href="#" onclick="router('about')" class="nav-link text-grey-dark hover:text-orange font-medium transition-colors" data-page="about">About Us</a>
+                <a href="#" onclick="router('plumbing')" class="nav-link text-grey-dark hover:text-orange font-medium transition-colors" data-page="plumbing">Plumbing Services</a>
+                <a href="#" onclick="router('boiler')" class="nav-link text-grey-dark hover:text-orange font-medium transition-colors" data-page="boiler">Boiler & Heating</a>
+                <a href="#" onclick="router('bathroom')" class="nav-link text-grey-dark hover:text-orange font-medium transition-colors" data-page="bathroom">Bathroom Installation</a>
+                <a href="#" onclick="router('emergency')" class="nav-link text-grey-dark hover:text-orange font-medium transition-colors" data-page="emergency">Emergency Plumbing</a>
+                <a href="#" onclick="router('contact')" class="nav-link text-grey-dark hover:text-orange font-medium transition-colors" data-page="contact">Contact Us</a>
+            </nav>
+
+            <!-- CTA Button Desktop -->
+            <div class="hidden lg:block">
+                <a href="tel:+447525539630" class="bg-orange hover:bg-orange-hover text-white font-bold py-3 px-6 rounded-full shadow-lg transition-transform transform hover:-translate-y-0.5 flex items-center gap-2">
+                    <i data-lucide="phone" class="w-4 h-4"></i> CALL NOW
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-toggle" class="lg:hidden text-navy focus:outline-none" aria-label="Open Menu">
+                <i data-lucide="menu" class="w-8 h-8"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 bg-white z-50 menu-closed lg:hidden flex flex-col pt-20 px-6 overflow-y-auto">
+            <button id="close-menu" class="absolute top-6 right-6 text-navy" aria-label="Close Menu">
+                <i data-lucide="x" class="w-8 h-8"></i>
+            </button>
+            <nav class="flex flex-col space-y-6 text-xl font-heading font-bold text-navy">
+                <a href="#" onclick="router('home'); toggleMobileMenu()" class="border-b border-grey-border pb-2">Home</a>
+                <a href="#" onclick="router('about'); toggleMobileMenu()" class="border-b border-grey-border pb-2">About Us</a>
+                <a href="#" onclick="router('plumbing'); toggleMobileMenu()" class="border-b border-grey-border pb-2">Plumbing Services</a>
+                <a href="#" onclick="router('boiler'); toggleMobileMenu()" class="border-b border-grey-border pb-2">Boiler & Heating</a>
+                <a href="#" onclick="router('bathroom'); toggleMobileMenu()" class="border-b border-grey-border pb-2">Bathroom Installation</a>
+                <a href="#" onclick="router('emergency'); toggleMobileMenu()" class="border-b border-grey-border pb-2 text-orange">Emergency Plumbing</a>
+                <a href="#" onclick="router('contact'); toggleMobileMenu()" class="border-b border-grey-border pb-2">Contact Us</a>
+                
+                <a href="tel:+447525539630" class="mt-8 bg-orange text-white text-center py-4 rounded-lg font-bold shadow-md">
+                    CALL 07525 539630
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="app-content" class="flex-grow">
+        <!-- Content injected via JS -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-navy-deep text-white pt-16 pb-8 mt-auto">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand Info -->
+                <div>
+                    <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop/mcuvVVnSI6y32vcJ/plumber-to-the-rescue-logo-zuPzXRY7J14k8xFJ.png" alt="Logo" class="h-12 w-auto mb-6 brightness-0 invert">
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Professional plumbing, heating, and bathroom installation services across Wakefield and surrounding areas. Reliable, responsive, and customer-focused.
+                    </p>
+                    <div class="flex items-center gap-2 text-orange font-bold">
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <span>4.9/5 Rating on Google</span>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-white">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li><a href="#" onclick="router('home')" class="hover:text-orange transition-colors">Home</a></li>
+                        <li><a href="#" onclick="router('about')" class="hover:text-orange transition-colors">About Us</a></li>
+                        <li><a href="#" onclick="router('plumbing')" class="hover:text-orange transition-colors">Plumbing Services</a></li>
+                        <li><a href="#" onclick="router('boiler')" class="hover:text-orange transition-colors">Boiler & Heating</a></li>
+                        <li><a href="#" onclick="router('bathroom')" class="hover:text-orange transition-colors">Bathroom Installation</a></li>
+                        <li><a href="#" onclick="router('contact')" class="hover:text-orange transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-white">Our Services</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li><a href="#" onclick="router('emergency')" class="hover:text-orange transition-colors">Emergency Plumbing</a></li>
+                        <li><a href="#" onclick="router('plumbing')" class="hover:text-orange transition-colors">Leak Detection & Repair</a></li>
+                        <li><a href="#" onclick="router('boiler')" class="hover:text-orange transition-colors">Boiler Servicing</a></li>
+                        <li><a href="#" onclick="router('bathroom')" class="hover:text-orange transition-colors">Bathroom Fitting</a></li>
+                        <li><a href="#" onclick="router('plumbing')" class="hover:text-orange transition-colors">Drainage Solutions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-white">Contact Details</h4>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-orange flex-shrink-0 mt-1"></i>
+                            <span>61 Manorfield Dr, Horbury,<br>Wakefield WF4 6JZ,<br>United Kingdom</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-5 h-5 text-orange flex-shrink-0"></i>
+                            <a href="tel:+447525539630" class="hover:text-white transition-colors">07525 539630</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="clock" class="w-5 h-5 text-orange flex-shrink-0"></i>
+                            <span>Open 24 Hours</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-navy-light pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                <p>&copy; 2026 Plumber To The Rescue Wakefield. All Rights Reserved.</p>
+                <div class="flex gap-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-grey-border p-4 z-40 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)]">
+        <a href="tel:+447525539630" class="block w-full bg-orange text-white text-center font-bold py-3 rounded-lg shadow-md active:scale-95 transition-transform">
+            Call For Help: 07525 539630
+        </a>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // --- DATA & CONTENT STORE ---
+        const pages = {
+            home: {
+                title: "Plumber Wakefield | Emergency Plumbing | Plumber To The Rescue",
+                description: "Looking for a reliable plumber in Wakefield? Contact Plumber To The Rescue for plumbing repairs, emergency callouts, boiler services and bathroom installations.",
+                render: () => `
+                    <!-- Hero Section -->
+                    <section class="relative bg-navy-deep pt-20 pb-24 lg:pt-32 lg:pb-32 overflow-hidden">
+                        <div class="absolute inset-0 opacity-20">
+                             <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROZ_oyAS-MgxPKEHzueNvT5wSDd-1rcNuS-mwJL2Ltagyomk6Lahpq48rQnOKGEm4eRK2xIcSzt9GLt8A6PyMaeyZGkdcpbQVC2tyF4rzAyiVcEbzbvi2M6xXsLDVYuHFvbt2Ki5coD41b=w229-h191-n-k-no-nu" class="w-full h-full object-cover" alt="Background">
+                        </div>
+                        <div class="container mx-auto px-4 relative z-10">
+                            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                                <div class="text-white fade-in-up">
+                                    <span class="inline-block bg-orange/20 text-orange px-4 py-1 rounded-full text-sm font-bold mb-6 uppercase tracking-wider">Your Local Plumbing Specialists in Wakefield</span>
+                                    <h1 class="text-4xl lg:text-6xl font-extrabold leading-tight mb-6">Reliable Plumbing Services in Wakefield – Here When You Need Us</h1>
+                                    <p class="text-lg text-gray-300 mb-8 max-w-xl">From unexpected plumbing emergencies and leaking pipes to boiler installations and complete bathroom improvements, Plumber To The Rescue Wakefield provides professional plumbing solutions for customers across Wakefield and surrounding areas.</p>
+                                    
+                                    <div class="flex flex-col sm:flex-row gap-4 mb-10">
+                                        <a href="tel:+447525539630" class="bg-orange hover:bg-orange-hover text-white font-bold py-4 px-8 rounded-lg shadow-lg transition-transform transform hover:-translate-y-1 text-center">Call Our Plumbers</a>
+                                        <a href="#" onclick="router('plumbing')" class="bg-transparent border-2 border-white hover:bg-white hover:text-navy text-white font-bold py-4 px-8 rounded-lg transition-colors text-center">Explore Our Services</a>
+                                    </div>
+
+                                    <div class="flex flex-wrap gap-6 text-sm font-medium text-gray-300">
+                                        <div class="flex items-center gap-2"><i data-lucide="star" class="text-orange fill-current w-4 h-4"></i> 4.9/5 Google Rating</div>
+                                        <div class="flex items-center gap-2"><i data-lucide="message-square" class="text-orange w-4 h-4"></i> 46 Reviews</div>
+                                        <div class="flex items-center gap-2"><i data-lucide="clock" class="text-orange w-4 h-4"></i> 24-Hour Availability</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="relative hidden lg:block fade-in-up delay-200">
+                                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white/10">
+                                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TtQnA-keIB5G1EbybXfZFl-BAThOeHLLv199tvO4LkrGAWVywYqznPmMZIlkcQ9SzXa9NLJcNX85MjFimefI21HSiMVdzsPAKbdu64PO8sC_6nxP9qBRdmusUnggQD3X4MiHbWKtwM6oA=s680-w680-h510-rw" alt="Professional Plumber Working" class="w-full h-auto object-cover">
+                                    </div>
+                                    <!-- Floating Badge -->
+                                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl flex items-center gap-4 animate-bounce-slow">
+                                        <div class="bg-green-100 p-3 rounded-full text-green-600">
+                                            <i data-lucide="shield-check" class="w-6 h-6"></i>
+                                        </div>
+                                        <div>
+                                            <p class="font-bold text-navy text-lg">Trusted Local</p>
+                                            <p class="text-sm text-grey-text">Wakefield Based</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Trust Strip -->
+                    <section class="bg-white py-10 border-b border-grey-border">
+                        <div class="container mx-auto px-4">
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                                <div class="flex flex-col items-center gap-3">
+                                    <div class="w-12 h-12 bg-orange-light rounded-full flex items-center justify-center text-orange"><i data-lucide="zap" class="w-6 h-6"></i></div>
+                                    <h3 class="font-bold text-navy">Responsive Service</h3>
+                                </div>
+                                <div class="flex flex-col items-center gap-3">
+                                    <div class="w-12 h-12 bg-orange-light rounded-full flex items-center justify-center text-orange"><i data-lucide="hammer" class="w-6 h-6"></i></div>
+                                    <h3 class="font-bold text-navy">Professional Workmanship</h3>
+                                </div>
+                                <div class="flex flex-col items-center gap-3">
+                                    <div class="w-12 h-12 bg-orange-light rounded-full flex items-center justify-center text-orange"><i data-lucide="smile" class="w-6 h-6"></i></div>
+                                    <h3 class="font-bold text-navy">Friendly Approach</h3>
+                                </div>
+                                <div class="flex flex-col items-center gap-3">
+                                    <div class="w-12 h-12 bg-orange-light rounded-full flex items-center justify-center text-orange"><i data-lucide="message-circle" class="w-6 h-6"></i></div>
+                                    <h3 class="font-bold text-navy">Clear Communication</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Intro Section -->
+                    <section class="py-20 bg-grey-bg">
+                        <div class="container mx-auto px-4">
+                            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                                <div class="order-2 lg:order-1 relative">
+                                    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SgY-NN-a7rjjES2O3p-zVnPcK6JGIqPYbohjeuOqJ7KJ90f9-45amUeKWILEbwbgPE_LfpeIqbunMyIDFP7kU2WxCaKuyNIfA8zXJ5NJjjnWcL57HpsVdlB1EVTz5orZcBmvfSF2eqApTg=s680-w680-h510-rw" alt="Plumbing Tools" class="rounded-2xl shadow-lg w-full">
+                                    <div class="absolute -top-4 -right-4 w-24 h-24 bg-orange rounded-full opacity-20 blur-2xl"></div>
+                                </div>
+                                <div class="order-1 lg:order-2">
+                                    <h2 class="text-3xl lg:text-4xl font-bold text-navy mb-6">Your Trusted Local Plumbers in Wakefield</h2>
+                                    <p class="text-grey-text mb-6 leading-relaxed">
+                                        At Plumber To The Rescue Wakefield, we understand that plumbing issues can be stressful. Whether it's a dripping tap disrupting your sleep or a burst pipe threatening your property, our team is ready to assist. We pride ourselves on delivering high-quality workmanship with a friendly, professional approach.
+                                    </p>
+                                    <p class="text-grey-text mb-8 leading-relaxed">
+                                        Serving Wakefield, Horbury, and the wider West Yorkshire area, we handle everything from routine maintenance to complex installations. Our goal is simple: to provide reliable solutions that stand the test of time.
+                                    </p>
+                                    <a href="#" onclick="router('about')" class="text-orange font-bold hover:text-navy transition-colors flex items-center gap-2 group">
+                                        Learn More About Us <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Services Grid -->
+                    <section class="py-20 bg-white">
+                        <div class="container mx-auto px-4">
+                            <div class="text-center max-w-3xl mx-auto mb-16">
+                                <h2 class="text-3xl lg:text-4xl font-bold text-navy mb-4">Comprehensive Plumbing Solutions</h2>
+                                <p class="text-grey-text">Expert services tailored to your home's needs.</p>
+                            </div>
+                            
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <!-- Card 1 -->
+                                <div class="bg-white border border-grey-border rounded-xl p-8 hover:shadow-xl transition-shadow group cursor-pointer" onclick="router('plumbing')">
+                                    <div class="w-14 h-14 bg-navy-light/10 rounded-lg flex items-center justify-center text-navy mb-6 group-hover:bg-orange group-hover:text-white transition-colors">
+                                        <i data-lucide="wrench" class="w-7 h-7"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-navy mb-3">General Plumbing</h3>
+                                    <p class="text-grey-text mb-4 text-sm">Repairs for leaks, taps, toilets, and pipework. Reliable fixes for everyday plumbing problems.</p>
+                                    <span class="text-orange font-semibold text-sm">View Services &rarr;</span>
+                                </div>
+
+                                <!-- Card 2 -->
+                                <div class="bg-white border border-grey-border rounded-xl p-8 hover:shadow-xl transition-shadow group cursor-pointer" onclick="router('emergency')">
+                                    <div class="w-14 h-14 bg-navy-light/10 rounded-lg flex items-center justify-center text-navy mb-6 group-hover:bg-orange group-hover:text-white transition-colors">
+                                        <i data-lucide="alert-triangle" class="w-7 h-7"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-navy mb-3">Emergency Plumbing</h3>
+                                    <p class="text-grey-text mb-4 text-sm">24/7 availability for burst pipes, severe leaks, and urgent plumbing failures.</p>
+                                    <span class="text-orange font-semibold text-sm">Get Help Now &rarr;</span>
+                                </div>
+
+                                <!-- Card 3 -->
+                                <div class="bg-white border border-grey-border rounded-xl p-8 hover:shadow-xl transition-shadow group cursor-pointer" onclick="router('boiler')">
+                                    <div class="w-14 h-14 bg-navy-light/10 rounded-lg flex items-center justify-center text-navy mb-6 group-hover:bg-orange group-hover:text-white transition-colors">
+                                        <i data-lucide="flame" class="w-7 h-7"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-navy mb-3">Boiler & Heating</h3>
+                                    <p class="text-grey-text mb-4 text-sm">Installation, servicing, and repairs to keep your home warm and comfortable.</p>
+                                    <span class="text-orange font-semibold text-sm">Learn More &rarr;</span>
+                                </div>
+
+                                <!-- Card 4 -->
+                                <div class="bg-white border border-grey-border rounded-xl p-8 hover:shadow-xl transition-shadow group cursor-pointer" onclick="router('bathroom')">
+                                    <div class="w-14 h-14 bg-navy-light/10 rounded-lg flex items-center justify-center text-navy mb-6 group-hover:bg-orange group-hover:text-white transition-colors">
+                                        <i data-lucide="bath" class="w-7 h-7"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-navy mb-3">Bathroom Installation</h3>
+                                    <p class="text-grey-text mb-4 text-sm">Complete bathroom fitting, shower installations, and sanitaryware upgrades.</p>
+                                    <span class="text-orange font-semibold text-sm">View Projects &rarr;</span>
+                                </div>
+
+                                <!-- Card 5 -->
+                                <div class="bg-white border border-grey-border rounded-xl p-8 hover:shadow-xl transition-shadow group cursor-pointer" onclick="router('plumbing')">
+                                    <div class="w-14 h-14 bg-navy-light/10 rounded-lg flex items-center justify-center text-navy mb-6 group-hover:bg-orange group-hover:text-white transition-colors">
+                                        <i data-lucide="droplets" class="w-7 h-7"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-navy mb-3">Drainage Services</h3>
+                                    <p class="text-grey-text mb-4 text-sm">Unblocking drains, sewer repairs, and preventative maintenance solutions.</p>
+                                    <span class="text-orange font-semibold text-sm">View Services &rarr;</span>
+                                </div>
+
+                                <!-- Card 6 -->
+                                <div class="bg-white border border-grey-border rounded-xl p-8 hover:shadow-xl transition-shadow group cursor-pointer" onclick="router('plumbing')">
+                                    <div class="w-14 h-14 bg-navy-light/10 rounded-lg flex items-center justify-center text-navy mb-6 group-hover:bg-orange group-hover:text-white transition-colors">
+                                        <i data-lucide="waves" class="w-7 h-7"></i>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-navy mb-3">Water Systems</h3>
+                                    <p class="text-grey-text mb-4 text-sm">Tank installations, pump repairs, and water heater maintenance.</p>
+                                    <span class="text-orange font-semibold text-sm">View Services &rarr;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Why Choose Us -->
+                    <section class="py-20 bg-navy text-white">
+                        <div class="container mx-auto px-4">
+                            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                                <div>
+                                    <h2 class="text-3xl lg:text-4xl font-bold mb-6">Why Choose Plumber To The Rescue Wakefield?</h2>
+                                    <div class="space-y-6">
+                                        <div class="flex gap-4">
+                                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-orange flex items-center justify-center"><i data-lucide="check" class="w-5 h-5 text-white"></i></div>
+                                            <div>
+                                                <h4 class="font-bold text-lg">Wide Range of Services</h4>
+                                                <p class="text-gray-300 text-sm mt-1">From minor repairs to major installations, we handle it all.</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex gap-4">
+                                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-orange flex items-center justify-center"><i data-lucide="check" class="w-5 h-5 text-white"></i></div>
+                                            <div>
+                                                <h4 class="font-bold text-lg">Emergency Availability</h4>
+                                                <p class="text-gray-300 text-sm mt-1">We are here 24 hours a day when you need us most.</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex gap-4">
+                                            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-orange flex items-center justify-center"><i data-lucide="check" class="w-5 h-5 text-white"></i></div>
+                                            <div>
+                                                <h4 class="font-bold text-lg">Transparent Communication</h4>
+                                                <p class="text-gray-300 text-sm mt-1">No hidden fees, just honest advice and clear pricing.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="relative">
+                                    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TdeiOUvkh5TnMQK1HiiP319FVUy44DKGdr6EODoV1c0Kgg96zLc_i35qZoiPwVNpbU7wIznbqFn619nn37ug06yWA5ymA50gWXCC6BanJix2E5DY2hXeMoVOtcKoAUKmUo439ij-itGgvU=s680-w680-h510-rw" alt="Happy Customer" class="rounded-xl shadow-2xl border-4 border-white/10">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Emergency Banner -->
+                    <section class="py-16 bg-orange relative overflow-hidden">
+                         <div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiNmZmYiLz48L3N2Zz4=')]"></div>
+                        <div class="container mx-auto px-4 text-center relative z-10">
+                            <h2 class="text-3xl lg:text-4xl font-bold text-white mb-4">Plumbing Emergency? We're Here to Help.</h2>
+                            <p class="text-white/90 mb-8 max-w-2xl mx-auto">Unexpected leaks, burst pipes and other plumbing problems can cause serious disruption. Contact Plumber To The Rescue Wakefield for emergency plumbing assistance.</p>
+                            <a href="tel:+447525539630" class="inline-block bg-white text-orange font-bold py-4 px-10 rounded-full shadow-lg hover:bg-navy hover:text-white transition-colors text-lg">CALL 07525 539630</a>
+                        </div>
+                    </section>
+
+                    <!-- Testimonials -->
+                    <section class="py-20 bg-grey-bg">
+                        <div class="container mx-auto px-4">
+                            <div class="text-center mb-12">
+                                <h2 class="text-3xl font-bold text-navy mb-2">What Our Customers Say</h2>
+                                <div class="flex justify-center items-center gap-2 text-orange mb-2">
+                                    <i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i>
+                                </div>
+                                <p class="text-grey-text font-medium">Rated 4.9/5 based on 46 Google Reviews</p>
+                            </div>
+
+                            <div class="grid md:grid-cols-3 gap-8">
+                                <div class="bg-white p-8 rounded-xl shadow-sm border border-grey-border">
+                                    <div class="flex text-orange mb-4"><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i></div>
+                                    <p class="text-grey-dark italic mb-6">"Highly professional and reliable service! They responded to my request incredibly quickly."</p>
+                                    <div class="font-bold text-navy">- Verified Customer</div>
+                                </div>
+                                <div class="bg-white p-8 rounded-xl shadow-sm border border-grey-border">
+                                    <div class="flex text-orange mb-4"><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i></div>
+                                    <p class="text-grey-dark italic mb-6">"Had a leak under the kitchen sink and Plumber to the Rescue came out quickly and sorted it without any hassle."</p>
+                                    <div class="font-bold text-navy">- Verified Customer</div>
+                                </div>
+                                <div class="bg-white p-8 rounded-xl shadow-sm border border-grey-border">
+                                    <div class="flex text-orange mb-4"><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i><i data-lucide="star" class="fill-current w-4 h-4"></i></div>
+                                    <p class="text-grey-dark italic mb-6">"Very professional and great service. The leak was fixed promptly and with minimal mess."</p>
+                                    <div class="font-bold text-navy">- Verified Customer</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- FAQ -->
+                    <section class="py-20 bg-white">
+                        <div class="container mx-auto px-4 max-w-3xl">
+                            <h2 class="text-3xl font-bold text-navy mb-10 text-center">Frequently Asked Questions</h2>
+                            <div class="space-y-4">
+                                <details class="group bg-grey-bg rounded-lg p-6 cursor-pointer">
+                                    <summary class="flex justify-between items-center font-bold text-navy list-none">
+                                        Do you offer emergency plumbing services?
+                                        <span class="transition group-open:rotate-180"><i data-lucide="chevron-down"></i></span>
+                                    </summary>
+                                    <p class="text-grey-text mt-4 leading-relaxed">Yes, we are available 24 hours a day for emergency plumbing situations such as burst pipes, severe leaks, and water supply issues.</p>
+                                </details>
+                                <details class="group bg-grey-bg rounded-lg p-6 cursor-pointer">
+                                    <summary class="flex justify-between items-center font-bold text-navy list-none">
+                                        What areas do you cover?
+                                        <span class="transition group-open:rotate-180"><i data-lucide="chevron-down"></i></span>
+                                    </summary>
+                                    <p class="text-grey-text mt-4 leading-relaxed">We primarily serve Wakefield, Horbury, and the surrounding areas in West Yorkshire.</p>
+                                </details>
+                                <details class="group bg-grey-bg rounded-lg p-6 cursor-pointer">
+                                    <summary class="flex justify-between items-center font-bold text-navy list-none">
+                                        Do you install bathrooms?
+                                        <span class="transition group-open:rotate-180"><i data-lucide="chevron-down"></i></span>
+                                    </summary>
+                                    <p class="text-grey-text mt-4 leading-relaxed">Yes, we offer professional bathroom installation services including shower fitting, toilet installation, and general plumbing upgrades.</p>
+                                </details>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Final CTA -->
+                    <section class="py-20 bg-navy-deep text-center">
+                        <div class="container mx-auto px-4">
+                            <h2 class="text-3xl lg:text-4xl font-bold text-white mb-6">Need a Reliable Plumber in Wakefield?</h2>
+                            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                                <a href="tel:+447525539630" class="bg-orange hover:bg-orange-hover text-white font-bold py-4 px-8 rounded-lg shadow-lg transition-transform transform hover:-translate-y-1">Call Now</a>
+                                <a href="#" onclick="router('contact')" class="bg-transparent border-2 border-white hover:bg-white hover:text-navy text-white font-bold py-4 px-8 rounded-lg transition-colors">Contact Us</a>
+                            </div>
+                        </div>
+                    </section>
+                `
+            },
+            about: {
+                title: "About Us | Plumber To The Rescue Wakefield",
+                description: "Discover Plumber To The Rescue Wakefield and our approach to plumbing, heating and bathroom services across Wakefield.",
+                render: () => `
+                    <div class="bg-navy-deep py-20 text-center">
+                        <div class="container mx-auto px-4">
+                            <h1 class="text-4xl lg:text-5xl font-bold text-white mb-4">About Plumber To The Rescue Wakefield</h1>
+                            <p class="text-xl text-gray-300">Local Plumbing Professionals Focused on Reliable Service</p>
+                        </div>
+                    </div>
+
+                    <section class="py-20 bg-white">
+                        <div class="container mx-auto px-4">
+                            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                                <div>
+                                    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QkEgbDwA2VbxrQIPlNAJfdwzc4RQQg5BVFcDbhkFybEdZ9ucCoWa1fwhKG6yFyPxhLkI9tEZTWds1WTqvXphujwIVyyWUjXg9SQs_R7_wyUQ_DStpcgh2eEEy5-07IA23MsZDJAGOXc0bn=s680-w680-h510-rw" alt="Team at work" class="rounded-xl shadow-lg w-full">
+                                </div>
+                                <div>
+                                    <h2 class="text-3xl font-bold text-navy mb-6">About the Company</h2>
+                                    <p class="text-grey-text mb-6 leading-relaxed">
+                                        Plumber To The Rescue Wakefield is a dedicated local plumbing business serving the Wakefield community. We established ourselves with a simple mission: to provide honest, high-quality plumbing services that residents can rely on.
+                                    </p>
+                                    <p class="text-grey-text mb-6 leading-relaxed">
+                                        Based in Horbury, we are perfectly positioned to respond quickly to calls across Wakefield and the surrounding West Yorkshire areas. Our reputation is built on trust, reliability, and the satisfaction of our customers.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="py-20 bg-grey-bg">
+                        <div class="container mx-auto px-4">
+                            <div class="max-w-4xl mx-auto">
+                                <h2 class="text-3xl font-bold text-navy mb-8 text-center">Our Approach to Plumbing</h2>
+                                <div class="grid md:grid-cols-2 gap-8">
+                                    <div class="bg-white p-8 rounded-xl shadow-sm">
+                                        <h3 class="text-xl font-bold text-navy mb-4">Customer First</h3>
+                                        <p class="text-grey-text">We believe in treating every customer's home with respect. We arrive on time, explain the work clearly, and leave your property clean and tidy.</p>
+                                    </div>
+                                    <div class="bg-white p-8 rounded-xl shadow-sm">
+                                        <h3 class="text-xl font-bold text-navy mb-4">Quality Workmanship</h3>
+                                        <p class="text-grey-text">We don't cut corners. Whether it's a small repair or a large installation, we use quality materials and proven techniques to ensure lasting results.</p>
+                                    </div>
+                                    <div class="bg-white p-8 rounded-xl shadow-sm">
+                                        <h3 class="text-xl font-bold text-navy mb-4">Transparent Pricing</h3>
+                                        <p class="text-grey-text">No nasty surprises. We aim to provide clear information about costs before starting work, so you know exactly what to expect.</p>
+                                    </div>
+                                    <div class="bg-white p-8 rounded-xl shadow-sm">
+                                        <h3 class="text-xl font-bold text-navy mb-4">Local Expertise</h3>
+                                        <p class="text-grey-text">Being local means we understand the specific plumbing challenges faced by properties in Wakefield and Horbury.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="py-20 bg-white">
+                        <div class="container mx-auto px-4 text-center">
+                            <h2 class="text-3xl font-bold text-navy mb-6">Areas We Serve</h2>
+                            <p class="text-grey-text max-w-2xl mx-auto mb-8">
+                                While based in Horbury, our service van covers a wide area. We regularly work in Wakefield city centre, surrounding villages, and throughout the WF postcode area.
+                            </p>
+                            <div class="flex flex-wrap justify-center gap-4">
+                                <span class="bg-grey-bg px-4 py-2 rounded-full text-navy font-medium">Wakefield</span>
+                                <span class="bg-grey-bg px-4 py-2 rounded-full text-navy font-medium">Horbury</span>
+                                <span class="bg-grey-bg px-4 py-2 rounded-full text-navy font-medium">West Yorkshire</span>
+                            </div>
+                            <div class="mt-12">
+                                <a href="#" onclick="router('contact')" class="bg-orange text-white font-bold py-3 px-8 rounded-lg hover:bg-orange-hover transition-colors">Contact Us Today</a>
+                            </div>
+                        </div>
+                    </section>
+                `
+            },
+            plumbing: {
+                title: "Plumbing Services Wakefield | Repairs & Installations",
+                description: "Explore plumbing services in Wakefield, including leak repairs, pipe repairs, taps, toilets, drains and water systems.",
+                render: () => `
+                    <div class="bg-navy-deep py-20 text-center">
+                        <div class="container mx-auto px-4">
+                            <h1 class="text-4xl lg:text-5xl font-bold text-white mb-4">Professional Plumbing Services in Wakefield</h1>
+                            <p class="text-xl text-gray-300">Comprehensive Solutions for Every Plumbing Need</p>
+                        </div>
+                    </div>
+
+                    <section class="py-20 bg-white">
+                        <div class="container mx-auto px-4">
+                            <div class="grid lg:grid-cols-3 gap-12">
+                                <!-- Sidebar / Summary -->
+                                <div class="lg:col-span-1 space-y-8">
+                                    <div class="bg-grey-bg p-6 rounded-xl sticky top-24">
+                                        <h3 class="text-xl font-bold text-navy mb-4">Need a Plumber?</h3>
+                                        <p class="text-grey-text mb-6 text-sm">Whether it's a leaking tap or a full drainage issue, we have the tools and expertise to fix it.</p>
+                                        <a href="tel:+447525539630" class="block w-full bg-orange text-white text-center font-bold py-3 rounded-lg mb-3 hover:bg-orange-hover transition-colors">Call 07525 539630</a>
+                                        <a href="#" onclick="router('contact')" class="block w-full border border-navy text-navy text-center font-bold py-3 rounded-lg hover:bg-navy hover:text-white transition-colors">Request Quote</a>
+                                    </div>
+                                </div>
+
+                                <!-- Main Content -->
+                                <div class="lg:col-span-2 space-y-16">
+                                    
+                                    <!-- Leak Detection -->
+                                    <div class="scroll-mt-24" id="leaks">
+                                        <div class="flex items-center gap-4 mb-4">
+                                            <div class="bg-orange-light p-3 rounded-lg text-orange"><i data-lucide="search" class="w-6 h-6"></i></div>
+                                            <h2 class="text-2xl font-bold text-navy">Leak Detection & Repair</h2>
+                                        </div>
+                                        <p class="text-grey-text mb-4">Hidden leaks can cause significant damage to your property if left unchecked. We use advanced detection methods to locate leaks in pipes, walls, and floors without unnecessary destruction.</p>
+                                        <ul class="list-disc pl-5 text-grey-text space-y-2 mb-4">
+                                            <li>Plumbing Leak Detection</li>
+                                            <li>Plumbing Pipe Repair</li>
+                                            <li>Plumbing Leak Repair</li>
+                                        </ul>
+                                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RCYyqwO-uIoVeYeWsXMQZwudQx7V9v4K9aUAprGypIhvuv1cPOZk8zjJRHAYaLINeMrlpjVzxNGyumcMzH91BxJrwzf2hsi8O5z063HBPViPkoaNKPQOeh_Orewo0I3BHCUH2UgvfBXzE=s680-w680-h510-rw" alt="Pipe Repair" class="rounded-lg w-full h-64 object-cover mt-4">
+                                    </div>
+
+                                    <hr class="border-grey-border">
+
+                                    <!-- Taps & Toilets -->
+                                    <div class="scroll-mt-24" id="sanitary">
+                                        <div class="flex items-center gap-4 mb-4">
+                                            <div class="bg-orange-light p-3 rounded-lg text-orange"><i data-lucide="faucet" class="w-6 h-6"></i></div>
+                                            <h2 class="text-2xl font-bold text-navy">Taps, Toilets & Showers</h2>
+                                        </div>
+                                        <p class="text-grey-text mb-4">From dripping taps that waste water to blocked toilets causing inconvenience, we handle all sanitary ware repairs and installations efficiently.</p>
+                                        <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                                            <div class="bg-grey-bg p-4 rounded-lg">
+                                                <h4 class="font-bold text-navy mb-2">Taps</h4>
+                                                <p class="text-sm text-grey-text">Tap Installation & Repair</p>
+                                            </div>
+                                            <div class="bg-grey-bg p-4 rounded-lg">
+                                                <h4 class="font-bold text-navy mb-2">Toilets</h4>
+                                                <p class="text-sm text-grey-text">Toilet Installation & Repair</p>
+                                            </div>
+                                            <div class="bg-grey-bg p-4 rounded-lg">
+                                                <h4 class="font-bold text-navy mb-2">Showers</h4>
+                                                <p class="text-sm text-grey-text">Shower Installation & Repair</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <hr class="border-grey-border">
+
+                                    <!-- Drainage -->
+                                    <div class="scroll-mt-24" id="drains">
+                                        <div class="flex items-center gap-4 mb-4">
+                                            <div class="bg-orange-light p-3 rounded-lg text-orange"><i data-lucide="git-pull-request" class="w-6 h-6"></i></div>
+                                            <h2 class="text-2xl font-bold text-navy">Drainage & Sewer Services</h2>
+                                        </div>
+                                        <p class="text-grey-text mb-4">Blocked drains and sewer issues require professional equipment. We provide thorough cleaning and repair services to restore flow and prevent future blockages.</p>
+                                        <ul class="list-disc pl-5 text-grey-text space-y-2">
+                                            <li>Drain Cleaning</li>
+                                            <li>Sewer Repair</li>
+                                            <li>Outdoor Plumbing System Repair</li>
+                                        </ul>
+                                    </div>
+
+                                    <hr class="border-grey-border">
+
+                                    <!-- Water Systems -->
+                                    <div class="scroll-mt-24" id="water-systems">
+                                        <div class="flex items-center gap-4 mb-4">
+                                            <div class="bg-orange-light p-3 rounded-lg text-orange"><i data-lucide="droplet" class="w-6 h-6"></i></div>
+                                            <h2 class="text-2xl font-bold text-navy">Water Systems & Appliances</h2>
+                                        </div>
+                                        <p class="text-grey-text mb-4">We ensure your water supply is clean, pressurized, and safe. This includes tank maintenance, pump installations, and connecting appliances.</p>
+                                        <div class="grid sm:grid-cols-2 gap-4">
+                                            <div class="bg-grey-bg p-4 rounded-lg">
+                                                <h4 class="font-bold text-navy mb-2">Heaters & Tanks</h4>
+                                                <p class="text-sm text-grey-text">Water Heater Installation/Repair<br>Water Tank Installation/Repair</p>
+                                            </div>
+                                            <div class="bg-grey-bg p-4 rounded-lg">
+                                                <h4 class="font-bold text-navy mb-2">Pumps & Disposal</h4>
+                                                <p class="text-sm text-grey-text">Sump Pump Installation/Repair<br>Waste Disposal Installation</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                `
+            },
+            boiler: {
+                title: "Boiler Services Wakefield | Installation & Repairs",
+                description: "Find out about boiler installation, repairs, servicing and central heating services in Wakefield.",
+                render: () => `
+                    <div class="bg-navy-deep py-20 text-center">
+                        <div class="container mx-auto px-4">
+                            <h1 class="text-4xl lg:text-5xl font-bold text-white mb-4">Boiler Installation, Repairs and Heating Services</h1>
+                            <p class="text-xl text-gray-300">Keeping Wakefield Warm and Comfortable</p>
+                        </div>
+                    </div>
+
+                    <section class="py-20 bg-white">
+                        <div class="container mx-auto px-4">
+                            <div class="max-w-4xl mx-auto">
+                                <div class="bg-orange-light border-l-4 border-orange p-6 mb-12 rounded-r-lg">
+                                    <h3 class="font-bold text-navy text-lg mb-2">Important Safety Information</h3>
+                                    <p class="text-navy text-sm">Please note: All applicable gas work must be performed by an appropriately Gas Safe registered engineer. We ensure all heating work complies with current safety regulations.</p>
+                                </div>
+
+                                <div class="grid md:grid-cols-2 gap-12 mb-16">
+                                    <div>
+                                        <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDZoEN_BjMuyYW-8_FTH4igsCge6p1QSYzgxSLzs914NmeFAUpi_NIJ3GDCTQl6m6RMhl9xG95KgS0EQE91uZD_aOwp4u9mgkICN17mDCar8hNnIN6H8Bxtz-ChM0unWpiLuWxYxg2_A7c=s680-w680-h510-rw" alt="Boiler System" class="rounded-xl shadow-lg w-full h-64 object-cover">
+                                    </div>
+                                    <div>
+                                        <h2 class="text-3xl font-bold text-navy mb-4">Boiler Services</h2>
+                                        <p class="text-grey-text mb-6">A functioning boiler is essential for UK homes. We provide comprehensive boiler services to ensure your heating system runs efficiently and safely.</p>
+                                        <ul class="space-y-3 text-grey-text">
+                                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="text-orange w-5 h-5"></i> Boiler Installation</li>
+                                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="text-orange w-5 h-5"></i> Boiler Replacement</li>
+                                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="text-orange w-5 h-5"></i> Boiler Repairs</li>
+                                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="text-orange w-5 h-5"></i> Boiler Servicing</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <h2 class="text-3xl font-bold text-navy mb-8 text-center">Central Heating Solutions</h2>
+                                <div class="grid md:grid-cols-3 gap-8">
+                                    <div class="bg-grey-bg p-6 rounded-xl">
+                                        <i data-lucide="thermometer" class="text-orange w-8 h-8 mb-4"></i>
+                                        <h3 class="font-bold text-navy text-lg mb-2">Radiator Installation</h3>
+                                        <p class="text-sm text-grey-text">Upgrading or adding radiators to improve heat distribution in your home.</p>
+                                    </div>
+                                    <div class="bg-grey-bg p-6 rounded-xl">
+                                        <i data-lucide="tool" class="text-orange w-8 h-8 mb-4"></i>
+                                        <h3 class="font-bold text-navy text-lg mb-2">Radiator Repairs</h3>
+                                        <p class="text-sm text-grey-text">Fixing cold spots, leaks, and valve issues to restore radiator efficiency.</p>
+                                    </div>
+                                    <div class="bg-grey-bg p-6 rounded-xl">
+                                        <i data-lucide="wind" class="text-orange w-8 h-8 mb-4"></i>
+                                        <h3 class="font-bold text-navy text-lg mb-2">Power Flushing</h3>
+                                        <p class="text-sm text-grey-text">Removing sludge and debris from your central heating system to prevent breakdowns.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="py-16 bg-navy text-white text-center">
+                        <div class="container mx-auto px-4">
+                            <h2 class="text-3xl font-bold mb-6">Is Your Boiler Making Strange Noises?</h2>
+                            <p class="mb-8 max-w-2xl mx-auto text-gray-300">Don't wait for a breakdown. Contact us for a professional inspection and repair service.</p>
+                            <a href="tel:+447525539630" class="bg-orange hover:bg-orange-hover text-white font-bold py-3 px-8 rounded-lg inline-block">Call for Heating Help</a>
+                        </div>
+                    </section>
+                `
+            },
+            bathroom: {
+                title: "Bathroom Installation Wakefield | Professional Plumbing",
+                description: "Explore bathroom installation, shower fitting, taps and bathroom plumbing services in Wakefield.",
+                render: () => `
+                    <div class="bg-navy-deep py-20 text-center">
+                        <div class="container mx-auto px-4">
+                            <h1 class="text-4xl lg:text-5xl font-bold text-white mb-4">Professional Bathroom Installation in Wakefield</h1>
+                            <p class="text-xl text-gray-300">Transform Your Bathroom With Professional Installation Services</p>
+                        </div>
+                    </div>
+
+                    <section class="py-20 bg-white">
+                        <div class="container mx-auto px-4">
+                            <div class="grid lg:grid-cols-2 gap-16 items-center mb-20">
+                                <div>
+                                    <h2 class="text-3xl font-bold text-navy mb-6">Complete Bathroom Fitting</h2>
+                                    <p class="text-grey-text mb-6 leading-relaxed">
+                                        A new bathroom can transform your daily routine. Plumber To The Rescue Wakefield offers expert installation services, handling all the plumbing aspects of your renovation with precision and care.
+                                    </p>
+                                    <p class="text-grey-text mb-6 leading-relaxed">
+                                        From moving pipes to installing modern sanitary ware, we ensure everything is connected correctly, sealed properly, and tested thoroughly.
+                                    </p>
+                                    <a href="#" onclick="router('contact')" class="text-orange font-bold hover:text-navy transition-colors">Get a Free Quote &rarr;</a>
+                                </div>
+                                <div>
+                                    <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SgY-NN-a7rjjES2O3p-zVnPcK6JGIqPYbohjeuOqJ7KJ90f9-45amUeKWILEbwbgPE_LfpeIqbunMyIDFP7kU2WxCaKuyNIfA8zXJ5NJjjnWcL57HpsVdlB1EVTz5orZcBmvfSF2eqApTg=s680-w680-h510-rw" alt="Bathroom Installation" class="rounded-xl shadow-lg w-full">
+                                </div>
+                            </div>
+
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div class="border border-grey-border p-8 rounded-xl hover:shadow-lg transition-shadow">
+                                    <h3 class="text-xl font-bold text-navy mb-3">Shower Installation</h3>
+                                    <p class="text-grey-text text-sm">Expert fitting of electric showers, mixer showers, and power showers. We ensure optimal water pressure and leak-free connections.</p>
+                                </div>
+                                <div class="border border-grey-border p-8 rounded-xl hover:shadow-lg transition-shadow">
+                                    <h3 class="text-xl font-bold text-navy mb-3">Sanitary Ware</h3>
+                                    <p class="text-grey-text text-sm">Professional installation of toilets, basins, and bidets. We handle both standard and wall-hung units securely.</p>
+                                </div>
+                                <div class="border border-grey-border p-8 rounded-xl hover:shadow-lg transition-shadow">
+                                    <h3 class="text-xl font-bold text-navy mb-3">Bathroom Plumbing</h3>
+                                    <p class="text-grey-text text-sm">Moving existing pipework, upgrading water supplies, and ensuring waste systems are compliant and efficient.</p>
+                                </div>
+                                <div class="border border-grey-border p-8 rounded-xl hover:shadow-lg transition-shadow">
+                                    <h3 class="text-xl font-bold text-navy mb-3">Tap Installation</h3>
+                                    <p class="text-grey-text text-sm">Fitting modern basin and bath taps, including thermostatic mixers for safety and comfort.</p>
+                                </div>
+                                <div class="border border-grey-border p-8 rounded-xl hover:shadow-lg transition-shadow">
+                                    <h3 class="text-xl font-bold text-navy mb-3">Repairs & Upgrades</h3>
+                                    <p class="text-grey-text text-sm">Don't need a full new suite? We can repair leaks, replace worn seals, and upgrade individual components.</p>
+                                </div>
+                                <div class="border border-grey-border p-8 rounded-xl hover:shadow-lg transition-shadow">
+                                    <h3 class="text-xl font-bold text-navy mb-3">Water Supply</h3>
+                                    <p class="text-grey-text text-sm">Ensuring your bathroom has adequate water pressure and flow for a luxurious experience.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                `
+            },
+            emergency: {
+                title: "24 Hour Emergency Plumber Wakefield | Call Now",
+                description: "Need an emergency plumber in Wakefield? Contact Plumber To The Rescue for help with leaks, burst pipes and urgent plumbing issues.",
+                render: () => `
+                    <div class="bg-red-600 py-20 text-center relative overflow-hidden">
+                        <div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAgNDBMMjAgMEw0MCA0MFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMSIvPjwvc3ZnPg==')]"></div>
+                        <div class="container mx-auto px-4 relative z-10">
+                            <h1 class="text-4xl lg:text-6xl font-extrabold text-white mb-4">24 Hour Emergency Plumber in Wakefield</h1>
+                            <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">Plumbing emergencies can happen at any time. From burst pipes and leaking taps to unexpected water leaks and plumbing failures, Plumber To The Rescue Wakefield is available for emergency plumbing callouts.</p>
+                            <a href="tel:+447525539630" class="inline-flex items-center gap-3 bg-white text-red-600 font-bold py-4 px-10 rounded-full shadow-2xl hover:bg-grey-bg transition-colors text-xl animate-pulse">
+                                <i data-lucide="phone-call" class="w-6 h-6"></i> CALL 07525 539630
+                            </a>
+                        </div>
+                    </div>
+
+                    <section class="py-20 bg-white">
+                        <div class="container mx-auto px-4">
+                            <div class="grid lg:grid-cols-3 gap-12">
+                                <div class="lg:col-span-2">
+                                    <h2 class="text-3xl font-bold text-navy mb-8">Common Plumbing Emergencies</h2>
+                                    
+                                    <div class="space-y-8">
+                                        <div class="flex gap-6">
+                                            <div class="flex-shrink-0 w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-600"><i data-lucide="alert-octagon" class="w-6 h-6"></i></div>
+                                            <div>
+                                                <h3 class="text-xl font-bold text-navy mb-2">Burst Pipes</h3>
+                                                <p class="text-grey-text">A burst pipe can flood your property in minutes. Turn off your main stopcock immediately if safe to do so and call us.</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex gap-6">
+                                            <div class="flex-shrink-0 w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-600"><i data-lucide="droplets" class="w-6 h-6"></i></div>
+                                            <div>
+                                                <h3 class="text-xl font-bold text-navy mb-2">Severe Leaks</h3>
+                                                <p class="text-grey-text">Whether it's under the sink or coming through the ceiling, we can locate and stop leaks quickly to minimize damage.</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex gap-6">
+                                            <div class="flex-shrink-0 w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-600"><i data-lucide="toilet" class="w-6 h-6"></i></div>
+                                            <div>
+                                                <h3 class="text-xl font-bold text-navy mb-2">Toilet Problems</h3>
+                                                <p class="text-grey-text">Overflowing toilets or complete blockages are unsanitary and disruptive. We provide rapid clearance and repair.</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex gap-6">
+                                            <div class="flex-shrink-0 w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-600"><i data-lucide="thermometer-snowflake" class="w-6 h-6"></i></div>
+                                            <div>
+                                                <h3 class="text-xl font-bold text-navy mb-2">No Hot Water</h3>
+                                                <p class="text-grey-text">While not always a flood risk, having no hot water in winter is an emergency for many households. We can diagnose boiler and tank issues.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="lg:col-span-1">
+                                    <div class="bg-grey-bg p-8 rounded-xl border-t-4 border-orange">
+                                        <h3 class="text-xl font-bold text-navy mb-4">Emergency Advice</h3>
+                                        <p class="text-sm text-grey-text mb-4">While waiting for us to arrive:</p>
+                                        <ul class="space-y-3 text-sm text-grey-text">
+                                            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-green-600 flex-shrink-0"></i> Turn off the main water stopcock if there is flooding.</li>
+                                            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-green-600 flex-shrink-0"></i> Turn off electricity at the fuse box if water is near sockets.</li>
+                                            <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-green-600 flex-shrink-0"></i> Place buckets under leaks to catch water.</li>
+                                            <li class="flex gap-2"><i data-lucide="x" class="w-4 h-4 text-red-600 flex-shrink-0"></i> Do not attempt complex DIY repairs on gas lines.</li>
+                                        </ul>
+                                        <div class="mt-8 pt-6 border-t border-grey-border">
+                                            <p class="font-bold text-navy mb-2">We are ready to help.</p>
+                                            <a href="tel:+447525539630" class="block w-full bg-orange text-white text-center font-bold py-3 rounded-lg hover:bg-orange-hover transition-colors">Call Now</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                `
+            },
+            contact: {
+                title: "Contact a Plumber in Wakefield | Plumber To The Rescue",
+                description: "Contact Plumber To The Rescue Wakefield for plumbing enquiries, emergency assistance and installation services.",
+                render: () => `
+                    <div class="bg-navy-deep py-20 text-center">
+                        <div class="container mx-auto px-4">
+                            <h1 class="text-4xl lg:text-5xl font-bold text-white mb-4">Contact Plumber To The Rescue Wakefield</h1>
+                            <p class="text-xl text-gray-300">We're Here to Help With Your Plumbing Needs</p>
+                        </div>
+                    </div>
+
+                    <section class="py-20 bg-white">
+                        <div class="container mx-auto px-4">
+                            <div class="grid lg:grid-cols-2 gap-16">
+                                <!-- Contact Info -->
+                                <div>
+                                    <h2 class="text-3xl font-bold text-navy mb-8">Get In Touch</h2>
+                                    <div class="space-y-8">
+                                        <div class="flex items-start gap-4">
+                                            <div class="bg-orange-light p-4 rounded-full text-orange"><i data-lucide="phone" class="w-6 h-6"></i></div>
+                                            <div>
+                                                <h3 class="font-bold text-navy text-lg">Telephone</h3>
+                                                <p class="text-grey-text mb-2">Available 24 Hours for Emergencies</p>
+                                                <a href="tel:+447525539630" class="text-2xl font-bold text-navy hover:text-orange transition-colors">07525 539630</a>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="flex items-start gap-4">
+                                            <div class="bg-orange-light p-4 rounded-full text-orange"><i data-lucide="map-pin" class="w-6 h-6"></i></div>
+                                            <div>
+                                                <h3 class="font-bold text-navy text-lg">Address</h3>
+                                                <p class="text-grey-text">61 Manorfield Dr, Horbury,<br>Wakefield WF4 6JZ,<br>United Kingdom</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="flex items-start gap-4">
+                                            <div class="bg-orange-light p-4 rounded-full text-orange"><i data-lucide="clock" class="w-6 h-6"></i></div>
+                                            <div>
+                                                <h3 class="font-bold text-navy text-lg">Opening Hours</h3>
+                                                <p class="text-grey-text">Open 24 Hours / 7 Days a Week</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="mt-12 rounded-xl overflow-hidden shadow-lg h-64 bg-grey-bg relative">
+                                        <iframe 
+                                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2385.123456789!2d-1.56!3d53.65!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x0!2s61+Manorfield+Dr,+Horbury,+Wakefield+WF4+6JZ!5e0!8m2!3m1!1s" 
+                                            width="100%" 
+                                            height="100%" 
+                                            style="border:0;" 
+                                            allowfullscreen="" 
+                                            loading="lazy" 
+                                            referrerpolicy="no-referrer-when-downgrade"
+                                            title="Google Maps Location"
+                                            class="absolute inset-0">
+                                        </iframe>
+                                        <!-- Fallback overlay if map fails or for privacy -->
+                                        <div class="absolute inset-0 flex items-center justify-center bg-grey-bg/50 pointer-events-none">
+                                            <span class="bg-white px-4 py-2 rounded shadow text-sm font-bold text-navy">Map: 61 Manorfield Dr, Horbury</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Form -->
+                                <div class="bg-grey-bg p-8 rounded-2xl shadow-sm">
+                                    <h2 class="text-2xl font-bold text-navy mb-6">Send Us an Enquiry</h2>
+                                    <form id="contact-form" class="space-y-6" onsubmit="handleFormSubmit(event)">
+                                        <div class="grid md:grid-cols-2 gap-6">
+                                            <div>
+                                                <label for="name" class="block text-sm font-bold text-navy mb-2">Full Name</label>
+                                                <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-grey-border focus:border-orange focus:ring-1 focus:ring-orange outline-none transition-colors" placeholder="John Smith">
+                                            </div>
+                                            <div>
+                                                <label for="phone" class="block text-sm font-bold text-navy mb-2">Telephone Number</label>
+                                                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 rounded-lg border border-grey-border focus:border-orange focus:ring-1 focus:ring-orange outline-none transition-colors" placeholder="07525...">
+                                            </div>
+                                        </div>
+                                        
+                                        <div>
+                                            <label for="email" class="block text-sm font-bold text-navy mb-2">Email Address</label>
+                                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-grey-border focus:border-orange focus:ring-1 focus:ring-orange outline-none transition-colors" placeholder="john@example.com">
+                                        </div>
+
+                                        <div>
+                                            <label for="service" class="block text-sm font-bold text-navy mb-2">Service Required</label>
+                                            <select id="service" name="service" class="w-full px-4 py-3 rounded-lg border border-grey-border focus:border-orange focus:ring-1 focus:ring-orange outline-none transition-colors bg-white">
+                                                <option value="General Plumbing">General Plumbing</option>
+                                                <option value="Emergency">Emergency Plumbing</option>
+                                                <option value="Boiler/Heating">Boiler & Heating</option>
+                                                <option value="Bathroom">Bathroom Installation</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                        </div>
+
+                                        <div>
+                                            <label for="message" class="block text-sm font-bold text-navy mb-2">Message</label>
+                                            <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 rounded-lg border border-grey-border focus:border-orange focus:ring-1 focus:ring-orange outline-none transition-colors" placeholder="Describe your issue..."></textarea>
+                                        </div>
+
+                                        <div class="flex items-start gap-3">
+                                            <input type="checkbox" id="privacy" name="privacy" required class="mt-1 w-4 h-4 text-orange border-grey-border rounded focus:ring-orange">
+                                            <label for="privacy" class="text-sm text-grey-text">I consent to having this website store my submitted information so they can respond to my inquiry.</label>
+                                        </div>
+
+                                        <button type="submit" class="w-full bg-orange hover:bg-orange-hover text-white font-bold py-4 rounded-lg shadow-md transition-transform transform active:scale-95">Send Enquiry</button>
+                                        
+                                        <div id="form-status" class="hidden p-4 rounded-lg text-center font-bold"></div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                `
+            }
+        };
+
+        // --- ROUTING LOGIC ---
+        function router(pageName) {
+            const page = pages[pageName] || pages['home'];
+            
+            // Update Title and Meta
+            document.title = page.title;
+            document.querySelector('meta[name="description"]').setAttribute("content", page.description);
+            
+            // Render Content
+            const contentDiv = document.getElementById('app-content');
+            contentDiv.innerHTML = page.render();
+            
+            // Re-initialize Icons
+            lucide.createIcons();
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+
+            // Update Active Nav State
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active', 'text-orange');
+                link.classList.add('text-grey-dark');
+                if(link.dataset.page === pageName) {
+                    link.classList.add('active', 'text-orange');
+                    link.classList.remove('text-grey-dark');
+                }
+            });
+        }
+
+        // --- MOBILE MENU LOGIC ---
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const closeMenuBtn = document.getElementById('close-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMobileMenu() {
+            if (mobileMenu.classList.contains('menu-closed')) {
+                mobileMenu.classList.remove('menu-closed');
+                mobileMenu.classList.add('menu-open');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            } else {
+                mobileMenu.classList.remove('menu-open');
+                mobileMenu.classList.add('menu-closed');
+                document.body.style.overflow = '';
+            }
+        }
+
+        mobileToggle.addEventListener('click', toggleMobileMenu);
+        closeMenuBtn.addEventListener('click', toggleMobileMenu);
+
+        // --- FORM HANDLING ---
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            const statusDiv = document.getElementById('form-status');
+            const originalText = btn.innerText;
+
+            // Simulate Loading
+            btn.disabled = true;
+            btn.innerText = "Sending...";
+            
+            // Simulate Network Request
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.innerText = originalText;
+                
+                // Success Message
+                statusDiv.className = "p-4 rounded-lg text-center font-bold bg-green-100 text-green-700 block";
+                statusDiv.innerText = "Thank you! Your enquiry has been sent successfully. We will contact you shortly.";
+                
+                e.target.reset();
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    statusDiv.classList.add('hidden');
+                }, 5000);
+            }, 1500);
+        }
+
+        // --- INITIALIZATION ---
+        document.addEventListener('DOMContentLoaded', () => {
+            router('home');
+        });
+
+    </script>
+</body>
+</html>
